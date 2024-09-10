@@ -1,0 +1,1 @@
+Luodaan projektia varten virtuaaliympäristöt visual studio codeen
